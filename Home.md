@@ -1,18 +1,33 @@
-Bienvenue sur le Wiki de mon projet chef d'oeuvre : 
+Welcome on my masterpiece wiki : 
 
-## Pitch du projet 
-Quel problème je résous (besoin) ?
-Pour qui  (utilisateurs) ?
-Comment (solution)? 
+# ## Pitch of my masterpiece 
 
-Quoi (besoins) qui (rôles) comment (réponse aux besoins)
+## What problem am I solving (solution) ?
 
-Objectif : résumer tout ça en quelques phrases synthétiques (4/5)
+** What should I watch now ?**
 
-## Les utilisateurs de mon application 
+Embarras du choix. Sur quelle plateforme est le contenu que je veux regarder ?
+Choisir la plateforme qui me convient grâce à des critiques.
+
+### For who  (users) ?
+
+For undecided viewer.
+
+### How (solution)? 
+
+Search engine. Records with a rate and a description for plateform, series or movies.
+Entries sorted by plateform, kind, novelty.  
+
+
+viewer
+
+What ? (needs) Who ? (role) How ? (Needs answer)
+
+Goals : Summ it up in a few sentences (4/5)
+
+## My App users 
 Détailler le "qui", les rôles, qui fait quoi dans mon application
 Administrateur : un rôle qui permet de tout faire dans l'application comme éditer, modifier, supprimer, n'importe quelle donnée.
 
-## Identifier les principales fonctionnalités
+# ## Identify main features
 A ajouter dans le "dashboard" du repository
-
