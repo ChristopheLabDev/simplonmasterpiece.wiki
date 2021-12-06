@@ -43,14 +43,14 @@ As an administrator I can edit everything in the website
 # Identify main features
 
 1. As an Internet user I can Create an account
-2. As an Internet user I can log in with my credentials
-3. As a logged user I can post an article about a content, an actor or a filmmaker.
-4. As a logged user I can vote if a critic is useful or funny
+2. As an Internet user I can log in my profile
+3. As a logged user I can post an article about a content, an actor or a filmmaker. 
 4. Feed of my profile
 5. What have I already watched ?
-7. As a internet user I can search with the engine a content by keyword
-8. As a logged user I can Post a keyword 
-9. As a moderator I can delete disrespectful posts
-10. As an administrator I can Delete profiles
+6. As a internet user I can search with the engine a content by keyword
+7. As a logged user I can Post a keyword 
+8. As a moderator I can delete disrespectful posts
+9. As an administrator I can Delete profiles
+10. As a logged user I can vote if a critic is useful or funny
 
 A ajouter dans le "dashboard" du repository
