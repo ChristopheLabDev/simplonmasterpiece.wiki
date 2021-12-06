@@ -1,23 +1,25 @@
 Welcome on WhatStream.com wiki : 
 
-# Pitch in English of my masterpiece 
+# Pitch in English of my masterpiece "WhatStream.com"
 
-## What problem am I solving (solution) ?
+## What problem am I solving ? (solution)
 
 Problem :
 What should I watch now ?
 Who already lived being spoilt for choice or completely disappointed by a lousy show ?
 On what platform is the content I will like to watch ? Is it a good deal for me to subscribe ?
-I'm already a subscriber to Netflix or Amazon Prime and I don't want to waste my time watching bad quality content.
+Or I'm already a subscriber to Netflix or Amazon Prime and I don't want to waste my time and money watching bad quality content.
 Link to subscribe to a provider.
 
 Solution :
 WhatStream.com provide you relevant features to choose what to watch and share your opinion with your friends and community.
+Such as a Search engine, a feed where is displayed relevant posts with my personal interests.
+Follow influencers, friends and community
 
 ### For who  (users) ?
 
 1. For undecided viewer.
-2. Platform subscribers who want to make the best of their time.
+2. Platform subscribers who want to make the best of their time and money.
 
 ### How (solution)? 
 
