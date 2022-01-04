@@ -6,7 +6,7 @@ Welcome on WhatStream.com wiki :
 
 Problem :
 What should I watch now ?
-Who already lived being spoilt for choice or completely disappointed by a lousy show ?
+Who has already lived being spoilt for choice or completely disappointed by a lousy show ?
 On what platform is the content I will like to watch ? Is it a good deal for me to subscribe ?
 Or I'm already a subscriber to Netflix or Amazon Prime and I don't want to waste my time and money watching bad quality content.
 Link to subscribe to a provider.
@@ -16,12 +16,12 @@ WhatStream.com provide you relevant features to choose what to watch and share y
 Such as a Search engine, a feed where is displayed relevant posts with my personal interests.
 Follow influencers, friends and community
 
-### For who  (users) ?
+## For who  (users) ?
 
 1. For undecided viewer.
 2. Platform subscribers who want to make the best of their time and money.
 
-### How (solution)? 
+## How (solution)? 
 
 Search engine.
 Records with a rate and a description for plateform, series or movies, actors and directors
@@ -45,7 +45,7 @@ As an administrator I can edit everything in the website
 
 1. As a prospect I can search with the engine a content by a keyword
 2. As a prospect I can read the page of a content
-As a prospect I can Create an account
+3. As a prospect I can Create an account
 2. As a prospect I can log in my profile
 3. As a logged user I can post an article about a platform, content, an actor or a filmmaker.
 4. As a logged user I can comment an article in order to give my opinion
