@@ -2,44 +2,41 @@ Welcome on WhatStream.com wiki :
 
 # Pitch in English of my masterpiece "WhatStream.com"
 
+What ? (needs) Who ? (role) How ? (Needs answer)
+
+Goals : Sum it up in a few sentences (4/5)
+
 ## What problem am I solving ? (solution)
 
 Problem :
 What should I watch now ?
 Who has already lived being spoilt for choice or completely disappointed by a lousy show ?
-On what platform is the content I will like to watch ? Is it a good deal for me to subscribe ?
+On what platform is the content I will like to watch ? Is it a good deal for me to subscribe to this streaming platform ?
 Or I'm already a subscriber to Netflix or Amazon Prime and I don't want to waste my time and money watching bad quality content.
-Link to subscribe to a provider.
+
 
 Solution :
-WhatStream.com provide you relevant features to choose what to watch and share your opinion with your friends and community.
+WhatStream.com provide you relevant informations and features to choose what to watch and share your opinion with your friends or the whole world.
 Such as a Search engine, a feed where is displayed relevant posts with my personal interests.
-Follow influencers, friends and community
+Follow influencers, friends and community.
+Compare the market to subscribe to a streaming provider.
 
-## For who  (users) ?
-
-1. For undecided viewer.
-2. Platform subscribers who want to make the best of their time and money.
-
-## How (solution)? 
-
-Search engine.
-Records with a rate and a description for plateform, series or movies, actors and directors
-Entries sorted by platform, kind, novelty.  
-
-
-viewer
-
-What ? (needs) Who ? (role) How ? (Needs answer)
-
-Goals : Summ it up in a few sentences (4/5)
-
+## For who (users) ?
 ## My App users 
-Détailler le "qui", les rôles, qui fait quoi dans mon application
-
+Détailler le "qui", les rôles, qui fait quoi dans mon application.
 As an administrator I can edit everything in the website
 (Administrateur : un rôle qui permet de tout faire dans l'application comme éditer, modifier, supprimer, n'importe quelle donnée.)
 (Modérateur : un rôle intermédiaire qui permet de supprimer les posts problématiques mais sans avoir les autres droits admin
+
+
+1. For undecided viewers.
+2. Platform subscribers who want to make the best of their time and money.
+
+
+## How (solution)? 
+
+WhatStream provides a mobile-first website to use in your couch. It provides a search engine and a lot of different entries to browse records about your prefered platform, filmmaker, show or actor. Rate an item, add a icon or a tag with a rate and a description for platform, series or movies, actors and directors
+Find a content by different entries sorted by platform, kind, novelty and so on.  
 
 # Identify main features
 
