@@ -39,6 +39,7 @@ Détailler le "qui", les rôles, qui fait quoi dans mon application
 
 As an administrator I can edit everything in the website
 (Administrateur : un rôle qui permet de tout faire dans l'application comme éditer, modifier, supprimer, n'importe quelle donnée.)
+(Modérateur : un rôle intermédiaire qui permet de supprimer les posts problématiques mais sans avoir les autres droits admin
 
 # Identify main features
 
