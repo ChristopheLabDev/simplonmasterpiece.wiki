@@ -43,17 +43,22 @@ As an administrator I can edit everything in the website
 
 # Identify main features
 
-1. As an Internet user I can Create an account
-2. As an Internet user I can log in my profile
-3. As a logged user I can post an article about a platform, content, an actor or a filmmaker. 
-4. Feed of my profile
-5. What have I already watched ?
-6. As an internet user I can search with the engine a content by keyword
-7. As a moderator I can Post a keyword 
-8. As a moderator I can delete a post
-9. As an administrator I can Delete a profile
-10. As a logged user I can vote on a post
-11. As a logged user I can tell if a post is funny
-12. As a logged user I can 
+1. As a prospect I can search with the engine a content by a keyword
+2. As a prospect I can read the page of a content
+As a prospect I can Create an account
+2. As a prospect I can log in my profile
+3. As a logged user I can post an article about a platform, content, an actor or a filmmaker.
+4. As a logged user I can comment an article in order to give my opinion
+5. As a logged user I can click on a tag or an icon to add a +1 vote to a post
+7. As a logged user I can add a profile to my following list
+8. As a logged user I can mark which content I've already watched ?
+9. 
+10. As a moderator I can Post a keyword
+11. As a moderator I can Post a keyword 
+12. As a moderator I can delete a post
+13. As an administrator I can Delete a profile
+14. As a logged user I can vote on a post
+15. As a logged user I can tell if a post is funny
+16. As a logged user I can 
 
 A ajouter dans le "dashboard" du repository
